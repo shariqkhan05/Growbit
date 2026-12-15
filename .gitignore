@@ -1,0 +1,12 @@
+# Private settings - never commit these
+secrets.h
+
+# Arduino / editor / OS files
+build/
+*.bin
+*.elf
+*.map
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

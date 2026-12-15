@@ -1,0 +1,19 @@
+{
+  "rules": {
+    "growbit": {
+      "$device": {
+        ".read": true,
+        "latest": {
+          ".write": false
+        },
+        "history": {
+          ".write": false
+        },
+        "command": {
+          ".write": true,
+          ".validate": "newData.hasChildren() || newData.val() == null"
+        }
+      }
+    }
+  }
+}
