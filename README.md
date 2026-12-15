@@ -14,7 +14,7 @@ A device that promotes rooftop gardening, helps beginners maintain and take care
 - firebase_rules.json
 
  # Documents
--index.html             
+- index.html             
 - Growbit_Business_Proposal.docx
 - Growbit_Short_Proposal.docx
 - Growbit_Basic_Build_Sheet.xlsx
